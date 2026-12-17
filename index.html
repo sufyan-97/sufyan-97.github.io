@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Muhammad Sufyan | Senior Full Stack Engineer</title>
-<meta name="description" content="Senior full stack engineer with 6+ years building web platforms in .NET, Node.js, Python, Angular and React for clients in the U.S., U.K. and Saudi Arabia.">
+<meta name="description" content="Senior full stack engineer with 6+ years building web platforms, cloud APIs and LLM features in .NET, Node.js, Python, Angular and React for clients in the U.S., U.K. and Saudi Arabia.">
 <meta name="author" content="Muhammad Sufyan">
 <meta name="theme-color" content="#0a0a0c">
 <meta name="color-scheme" content="dark">
@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sufyan-97.github.io/">
 <meta property="og:title" content="Muhammad Sufyan | Senior Full Stack Engineer">
-<meta property="og:description" content="Web platforms built end to end: .NET, Node.js and Python behind the API, Angular and React in front of it.">
+<meta property="og:description" content="Web platforms built end to end: cloud APIs, event-driven services and LLM features behind Angular and React front ends.">
 <meta property="og:image" content="https://sufyan-97.github.io/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -36,7 +36,7 @@
   "url": "https://sufyan-97.github.io/",
   "address": { "@type": "PostalAddress", "addressLocality": "Islamabad", "addressCountry": "PK" },
   "alumniOf": "Government College University",
-  "knowsAbout": [".NET", "C#", "Node.js", "Python", "Django", "Angular", "React", "TypeScript", "SQL Server", "PostgreSQL", "RabbitMQ", "AWS"],
+  "knowsAbout": [".NET", "C#", "Node.js", "Python", "Django", "Angular", "React", "TypeScript", "SQL Server", "PostgreSQL", "RabbitMQ", "AWS", "Docker", "Microservices", "LLM integration"],
   "sameAs": ["https://github.com/sufyan-97", "https://www.linkedin.com/in/muhammad-sufyan-373819140/"]
 }
 </script>
@@ -53,7 +53,9 @@
   </a>
   <nav aria-label="Sections">
     <a href="#about">Profile</a>
+    <a href="#focus">Focus</a>
     <a href="#work">Work</a>
+    <a href="#reviews" id="nav-reviews" hidden>Reviews</a>
     <a href="#experience">Experience</a>
     <a href="#stack">Stack</a>
     <a class="nav-cta" href="#contact">Contact</a>
@@ -69,7 +71,7 @@
     <span class="line">Sufyan</span>
   </h1>
   <div class="hero-foot">
-    <p class="lede" data-reveal style="--d:.5s">I build and ship web platforms end to end: .NET, Node.js and Python behind the API, Angular and React in front of it. Six years, three countries, fintech to food delivery.</p>
+    <p class="lede" data-reveal style="--d:.5s">I build and ship web platforms end to end: cloud APIs and event-driven services in .NET, Node.js and Python, Angular and React in front of them, and LLM features with guardrails. Six years, three countries, fintech to food delivery.</p>
     <div class="actions" data-reveal style="--d:.65s">
       <a class="btn btn-solid" href="#work"><span>See the work</span></a>
       <a class="btn" href="#contact"><span>Get in touch</span></a>
@@ -80,6 +82,21 @@
     <span class="hud" id="hud" aria-hidden="true"></span>
   </div>
 </section>
+
+<div class="ticker" aria-label="Kinds of work I do">
+  <div class="ticker-track">
+    <ul>
+      <li>LLM features with guardrails</li>
+      <li>Full stack TypeScript</li>
+      <li>Cloud APIs on AWS</li>
+      <li>Event-driven services</li>
+      <li>Fintech platforms</li>
+      <li>On-demand delivery apps</li>
+      <li>CI/CD and Docker</li>
+      <li>Performance tuning</li>
+    </ul>
+  </div>
+</div>
 
 <section class="section" id="about" aria-labelledby="about-h">
   <header class="sec-head">
@@ -94,6 +111,7 @@
     <div class="about-copy">
       <p data-reveal>My work has run through fintech, energy, and food ordering and delivery, for clients in the U.S., the U.K. and Saudi Arabia. Day to day that means C# with .NET, Node.js, Python and TypeScript, with Angular or React on the front end.</p>
       <p data-reveal style="--d:.1s">I&rsquo;ve led teams through sprint planning, code reviews and mentoring, set up CI/CD pipelines, and looked after the servers that releases land on. I&rsquo;m open to relocation and to remote work.</p>
+      <p data-reveal style="--d:.2s">Lately that includes LLM features, built so the model is never the last line of defence: structured output, safety checks in code and graded evals. I use AI coding assistants every day, and what they write goes through the same tests and code review as anything else.</p>
     </div>
   </div>
   <ul class="stats">
@@ -104,21 +122,100 @@
   </ul>
 </section>
 
+<section class="section" id="focus" aria-labelledby="focus-h">
+  <header class="sec-head">
+    <div>
+      <p class="label" data-scramble>02 / In demand</p>
+      <h2 class="h2" id="focus-h" data-reveal="lines"><span class="l"><span>What teams are</span></span><span class="l"><span>hiring for now.</span></span></h2>
+    </div>
+    <div class="slot" data-field="num" data-text="02" aria-hidden="true"></div>
+  </header>
+  <p class="sec-note" data-reveal>Seven kinds of work that keep showing up in job posts and client briefs. Each one links to a project where I have already done it.</p>
+  <ul class="bento">
+    <li class="card card-wide" data-reveal>
+      <div class="card-main">
+        <p class="card-tag"><i aria-hidden="true"></i>AI / LLM</p>
+        <h3 class="card-title">AI features with guardrails</h3>
+        <p class="card-text">LLM answers that are checked before anyone sees them. The output has to match a schema, the safety rules live in code and not in the prompt, and graded evals catch regressions when a prompt or model changes.</p>
+        <p class="card-proof"><span>Done in</span><a class="link" href="#p-menu">Menu Assistant</a></p>
+      </div>
+      <p class="card-fig"><b>20</b><span>graded eval questions run against every change</span></p>
+      <svg class="card-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg>
+    </li>
+    <li class="card" data-reveal style="--d:0.08s">
+      <div class="card-main">
+        <p class="card-tag"><i aria-hidden="true"></i>Web apps</p>
+        <h3 class="card-title">Full stack TypeScript</h3>
+        <p class="card-text">Angular in production and React with TypeScript on the front end, Node.js and Express behind the API. One language from the query to the button.</p>
+        <p class="card-proof"><span>Done in</span><a class="link" href="#p-ukfood">UK Food Service Platform</a><a class="link" href="#p-truck">Truck Routing</a></p>
+      </div>
+      <svg class="card-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg>
+    </li>
+    <li class="card" data-reveal>
+      <div class="card-main">
+        <p class="card-tag"><i aria-hidden="true"></i>Back end</p>
+        <h3 class="card-title">Event-driven services</h3>
+        <p class="card-text">Systems that pass messages instead of waiting on each other: RabbitMQ between a loan system and an investment system, and microservices behind a single REST API.</p>
+        <p class="card-proof"><span>Done in</span><a class="link" href="#p-ims">Investor Management System</a><a class="link" href="#p-energy">Energy Saving Platform</a></p>
+      </div>
+      <svg class="card-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg>
+    </li>
+    <li class="card" data-reveal style="--d:0.08s">
+      <div class="card-main">
+        <p class="card-tag"><i aria-hidden="true"></i>Cloud / DevOps</p>
+        <h3 class="card-title">Cloud delivery</h3>
+        <p class="card-text">AWS hosting tuned for performance and cost, Docker images, and CI/CD pipelines that take a merged pull request to a running release.</p>
+        <p class="card-proof"><span>Done in</span><a class="link" href="#p-energy">Energy Saving Platform</a><a class="link" href="#p-odd">ODD</a></p>
+      </div>
+      <svg class="card-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg>
+    </li>
+    <li class="card" data-reveal style="--d:0.16s">
+      <div class="card-main">
+        <p class="card-tag"><i aria-hidden="true"></i>Fintech</p>
+        <h3 class="card-title">Fintech platforms</h3>
+        <p class="card-text">Loan and investment software, where the numbers have to be right: database-first design on SQL Server, .NET services, and every change through pull requests and build pipelines.</p>
+        <p class="card-proof"><span>Done in</span><a class="link" href="#p-ims">Investor Management System</a></p>
+      </div>
+      <svg class="card-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg>
+    </li>
+    <li class="card card-wide" data-reveal>
+      <div class="card-main">
+        <p class="card-tag"><i aria-hidden="true"></i>Marketplaces</p>
+        <h3 class="card-title">On-demand delivery apps</h3>
+        <p class="card-text">Three-sided products for consumers, restaurants and riders: onboarding, menus, orders, payments, notifications and rider tracking.</p>
+        <p class="card-proof"><span>Done in</span><a class="link" href="#p-eatzya">Eatzya</a><a class="link" href="#p-ukfood">UK Food Service Platform</a><a class="link" href="#p-odd">ODD</a></p>
+      </div>
+      <p class="card-fig"><b>3</b><span>sides to serve at once: consumer, restaurant and rider</span></p>
+      <svg class="card-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg>
+    </li>
+    <li class="card" data-reveal style="--d:0.08s">
+      <div class="card-main">
+        <p class="card-tag"><i aria-hidden="true"></i>Performance</p>
+        <h3 class="card-title">Speed you can measure</h3>
+        <p class="card-text">API responses 30% faster through optimisation and caching, and load times cut by 20% with SQL query tuning.</p>
+        <p class="card-proof"><span>Done in</span><a class="link" href="#p-ukfood">UK Food Service Platform</a><a class="link" href="#p-jewel">Jewel Manager</a></p>
+      </div>
+      <svg class="card-arrow" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg>
+    </li>
+  </ul>
+</section>
+
 <section class="section" id="work" aria-labelledby="work-h">
   <header class="sec-head">
     <div>
-      <p class="label" data-scramble>02 / Selected work</p>
+      <p class="label" data-scramble>03 / Selected work</p>
       <h2 class="h2" id="work-h" data-reveal="lines"><span class="l"><span>Eight builds,</span></span><span class="l"><span>drawn as they run.</span></span></h2>
     </div>
-    <div class="slot" data-field="num" data-text="02" aria-hidden="true"></div>
+    <div class="slot" data-field="num" data-text="03" aria-hidden="true"></div>
   </header>
   <p class="sec-note" data-reveal>Most of this work belongs to clients, so there are no screenshots here. Each project is shown as its architecture instead.</p>
 
   <div class="projects">
 
-    <article class="proj" data-reveal>
+    <article class="proj" id="p-energy" data-cat="cloud" data-reveal>
       <div class="proj-idx" aria-hidden="true">01</div>
       <div class="proj-body">
+        <ul class="proj-cats" aria-label="Sector"><li>Energy tech</li><li class="alt">Cloud</li></ul>
         <p class="proj-meta">U.S. client / Lead developer</p>
         <h3 class="proj-title">Energy Saving Platform</h3>
         <p class="proj-desc">Leading the build of an energy-saving platform for a U.S. client. I gather requirements with the client directly, propose the solution and carry it through to release.</p>
@@ -132,9 +229,10 @@
       <figure class="proj-fig"><div class="diagram" data-diagram="energy" role="img" aria-label="Architecture: an Angular app calls a REST API that fans out to microservices backed by PostgreSQL, all hosted on AWS."></div></figure>
     </article>
 
-    <article class="proj" data-reveal>
+    <article class="proj" id="p-ims" data-cat="fintech" data-reveal>
       <div class="proj-idx" aria-hidden="true">02</div>
       <div class="proj-body">
+        <ul class="proj-cats" aria-label="Sector"><li>Fintech</li><li class="alt">Event-driven</li></ul>
         <p class="proj-meta">Saudi Arabia client / Full stack developer</p>
         <h3 class="proj-title">Investor Management System</h3>
         <p class="proj-desc">Part of a loan and investment management product for a client in Saudi Arabia. I work mainly on the Investor Management System and build both sides of each feature.</p>
@@ -149,76 +247,30 @@
       <figure class="proj-fig"><div class="diagram" data-diagram="ims" role="img" aria-label="Architecture: the loan system and the Investor Management System exchange messages through RabbitMQ. An Angular front end sits on the .NET services, which store data in SQL Server."></div></figure>
     </article>
 
-    <article class="proj" data-reveal>
+    <article class="proj" id="p-menu" data-cat="ai open" data-reveal>
       <div class="proj-idx" aria-hidden="true">03</div>
       <div class="proj-body">
-        <p class="proj-meta">Food ordering and delivery / Team lead, senior backend</p>
-        <h3 class="proj-title">Eatzya</h3>
-        <p class="proj-desc">A platform that lets restaurants offer takeaway and home delivery to their customers. I designed the back end and led the team that built it.</p>
+        <ul class="proj-cats" aria-label="Sector"><li>AI / LLM</li><li class="alt">Open source</li></ul>
+        <p class="proj-meta">Independent project / Design and build</p>
+        <h3 class="proj-title">Menu Assistant</h3>
+        <p class="proj-desc">Answers restaurant guests&rsquo; questions about a menu with an LLM, while the safety-critical parts are handled in code.</p>
         <ul class="proj-points">
-          <li>Services for onboarding, menus, orders and delivery</li>
-          <li>REST APIs and SQL Server schemas for consumers, restaurants and riders</li>
-          <li>Sprint planning, task assignment and code reviews</li>
+          <li>Diet and allergy needs detected before retrieval</li>
+          <li>Unsafe items filtered before the model sees them, and checked again after</li>
+          <li>Structured answers validated with Zod, plus 20 graded eval questions</li>
         </ul>
-        <ul class="tags" aria-label="Technologies"><li>.NET</li><li>SQL Server</li><li>REST APIs</li></ul>
+        <ul class="tags" aria-label="Technologies"><li>TypeScript</li><li>Node.js</li><li>Express</li><li>Zod</li></ul>
+        <p class="proj-links">
+          <a class="link" href="https://github.com/sufyan-97/menu-assistant" target="_blank" rel="noopener">Source</a>
+        </p>
       </div>
-      <figure class="proj-fig"><div class="diagram" data-diagram="eatzya" role="img" aria-label="Architecture: consumer, restaurant and rider clients all talk to one .NET API backed by SQL Server."></div></figure>
+      <figure class="proj-fig"><div class="diagram" data-diagram="menu" role="img" aria-label="Flow: a question passes through need detection and retrieval to the LLM, then through a safety check before the reply."></div></figure>
     </article>
 
-    <article class="proj" data-reveal>
+    <article class="proj" id="p-truck" data-cat="cloud open" data-reveal>
       <div class="proj-idx" aria-hidden="true">04</div>
       <div class="proj-body">
-        <p class="proj-meta">Restaurants, NGOs and riders / Senior backend developer</p>
-        <h3 class="proj-title">ODD <small>One Diner and Donner</small></h3>
-        <p class="proj-desc">Connects restaurants, NGOs and riders to manage dining and cut food waste through donations.</p>
-        <ul class="proj-points">
-          <li>Table reservations, instant or booked ahead</li>
-          <li>Diners donate leftover food and earn reward points on delivery</li>
-          <li>NGOs can request food directly from restaurants</li>
-          <li>Rider tracking end to end, across three rider types</li>
-          <li>CI/CD pipelines and deployment servers</li>
-        </ul>
-        <ul class="tags" aria-label="Technologies"><li>.NET</li><li>PostgreSQL</li><li>CI/CD</li></ul>
-      </div>
-      <figure class="proj-fig"><div class="diagram" data-diagram="odd" role="img" aria-label="Flow: a diner donates food at a restaurant, a rider carries it to an NGO, and NGOs can send requests back to the restaurant."></div></figure>
-    </article>
-
-    <article class="proj" data-reveal>
-      <div class="proj-idx" aria-hidden="true">05</div>
-      <div class="proj-body">
-        <p class="proj-meta">U.K. client / MEAN stack developer</p>
-        <h3 class="proj-title">UK Food Service Platform</h3>
-        <p class="proj-desc">Consumer, restaurant and rider apps for a U.K. food service, plus the Super Admin panel that runs them.</p>
-        <ul class="proj-points">
-          <li>Super Admin panel in Angular 14 for restaurants and order tracking</li>
-          <li>APIs in Node.js, Express and Sequelize on MySQL and MongoDB</li>
-          <li>Payment and notification integrations</li>
-          <li>API responses 30% faster through optimisation and caching</li>
-        </ul>
-        <ul class="tags" aria-label="Technologies"><li>Node.js</li><li>Express</li><li>Angular 14</li><li>Sequelize</li><li>MySQL</li><li>MongoDB</li></ul>
-      </div>
-      <figure class="proj-fig"><div class="diagram" data-diagram="ukfood" role="img" aria-label="Architecture: consumer, restaurant and rider apps and an Angular admin panel call a Node API, which uses MySQL, MongoDB and a payments provider."></div></figure>
-    </article>
-
-    <article class="proj" data-reveal>
-      <div class="proj-idx" aria-hidden="true">06</div>
-      <div class="proj-body">
-        <p class="proj-meta">Retail / Full stack developer</p>
-        <h3 class="proj-title">Jewel Manager</h3>
-        <p class="proj-desc">Orders, purchases, stock and sales for jewellery stores, in one application.</p>
-        <ul class="proj-points">
-          <li>Angular front end on .NET Framework services</li>
-          <li>Authentication and role-based access</li>
-          <li>SQL tuning that cut load time by 20%</li>
-        </ul>
-        <ul class="tags" aria-label="Technologies"><li>.NET Framework</li><li>Angular</li><li>SQL</li></ul>
-      </div>
-      <figure class="proj-fig"><div class="diagram" data-diagram="jewel" role="img" aria-label="Architecture: an Angular app goes through role-based access to .NET Framework services for orders, purchases, stock and sales, stored in SQL."></div></figure>
-    </article>
-
-    <article class="proj" data-reveal>
-      <div class="proj-idx" aria-hidden="true">07</div>
-      <div class="proj-body">
+        <ul class="proj-cats" aria-label="Sector"><li>Logistics</li><li class="alt">Open source</li><li class="live"><i aria-hidden="true"></i>Live</li></ul>
         <p class="proj-meta">Independent project / Design and build</p>
         <h3 class="proj-title">Weather-Aware Truck Routing</h3>
         <p class="proj-desc">Plans a truck trip, compares up to three routes and checks the forecast at each checkpoint for the time the truck gets there. Each route is scored for wind, rain and snow, and the safest one is recommended with a plain reason.</p>
@@ -236,53 +288,110 @@
       <figure class="proj-fig"><div class="diagram" data-diagram="truck" role="img" aria-label="Architecture: a React app calls a Django API, which gets truck routes from Valhalla and forecasts from Open-Meteo, then ranks the routes by risk."></div></figure>
     </article>
 
-    <article class="proj" data-reveal>
+    <article class="proj" id="p-eatzya" data-cat="market" data-reveal>
+      <div class="proj-idx" aria-hidden="true">05</div>
+      <div class="proj-body">
+        <ul class="proj-cats" aria-label="Sector"><li>On-demand delivery</li></ul>
+        <p class="proj-meta">Food ordering and delivery / Team lead, senior backend</p>
+        <h3 class="proj-title">Eatzya</h3>
+        <p class="proj-desc">A platform that lets restaurants offer takeaway and home delivery to their customers. I designed the back end and led the team that built it.</p>
+        <ul class="proj-points">
+          <li>Services for onboarding, menus, orders and delivery</li>
+          <li>REST APIs and SQL Server schemas for consumers, restaurants and riders</li>
+          <li>Sprint planning, task assignment and code reviews</li>
+        </ul>
+        <ul class="tags" aria-label="Technologies"><li>.NET</li><li>SQL Server</li><li>REST APIs</li></ul>
+      </div>
+      <figure class="proj-fig"><div class="diagram" data-diagram="eatzya" role="img" aria-label="Architecture: consumer, restaurant and rider clients all talk to one .NET API backed by SQL Server."></div></figure>
+    </article>
+
+    <article class="proj" id="p-ukfood" data-cat="market" data-reveal>
+      <div class="proj-idx" aria-hidden="true">06</div>
+      <div class="proj-body">
+        <ul class="proj-cats" aria-label="Sector"><li>On-demand delivery</li><li class="alt">Payments</li></ul>
+        <p class="proj-meta">U.K. client / MEAN stack developer</p>
+        <h3 class="proj-title">UK Food Service Platform</h3>
+        <p class="proj-desc">Consumer, restaurant and rider apps for a U.K. food service, plus the Super Admin panel that runs them.</p>
+        <ul class="proj-points">
+          <li>Super Admin panel in Angular 14 for restaurants and order tracking</li>
+          <li>APIs in Node.js, Express and Sequelize on MySQL and MongoDB</li>
+          <li>Payment and notification integrations</li>
+          <li>API responses 30% faster through optimisation and caching</li>
+        </ul>
+        <ul class="tags" aria-label="Technologies"><li>Node.js</li><li>Express</li><li>Angular 14</li><li>Sequelize</li><li>MySQL</li><li>MongoDB</li></ul>
+      </div>
+      <figure class="proj-fig"><div class="diagram" data-diagram="ukfood" role="img" aria-label="Architecture: consumer, restaurant and rider apps and an Angular admin panel call a Node API, which uses MySQL, MongoDB and a payments provider."></div></figure>
+    </article>
+
+    <article class="proj" id="p-odd" data-cat="market cloud" data-reveal>
+      <div class="proj-idx" aria-hidden="true">07</div>
+      <div class="proj-body">
+        <ul class="proj-cats" aria-label="Sector"><li>Social impact</li><li class="alt">Marketplace</li></ul>
+        <p class="proj-meta">Restaurants, NGOs and riders / Senior backend developer</p>
+        <h3 class="proj-title">ODD <small>One Diner and Donner</small></h3>
+        <p class="proj-desc">Connects restaurants, NGOs and riders to manage dining and cut food waste through donations.</p>
+        <ul class="proj-points">
+          <li>Table reservations, instant or booked ahead</li>
+          <li>Diners donate leftover food and earn reward points on delivery</li>
+          <li>NGOs can request food directly from restaurants</li>
+          <li>Rider tracking end to end, across three rider types</li>
+          <li>CI/CD pipelines and deployment servers</li>
+        </ul>
+        <ul class="tags" aria-label="Technologies"><li>.NET</li><li>PostgreSQL</li><li>CI/CD</li></ul>
+      </div>
+      <figure class="proj-fig"><div class="diagram" data-diagram="odd" role="img" aria-label="Flow: a diner donates food at a restaurant, a rider carries it to an NGO, and NGOs can send requests back to the restaurant."></div></figure>
+    </article>
+
+    <article class="proj" id="p-jewel" data-cat="retail" data-reveal>
       <div class="proj-idx" aria-hidden="true">08</div>
       <div class="proj-body">
-        <p class="proj-meta">Independent project / Design and build</p>
-        <h3 class="proj-title">Menu Assistant</h3>
-        <p class="proj-desc">Answers restaurant guests&rsquo; questions about a menu with an LLM, while the safety-critical parts are handled in code.</p>
+        <ul class="proj-cats" aria-label="Sector"><li>Retail</li><li class="alt">Inventory</li></ul>
+        <p class="proj-meta">Retail / Full stack developer</p>
+        <h3 class="proj-title">Jewel Manager</h3>
+        <p class="proj-desc">Orders, purchases, stock and sales for jewellery stores, in one application.</p>
         <ul class="proj-points">
-          <li>Diet and allergy needs detected before retrieval</li>
-          <li>Unsafe items filtered before the model sees them, and checked again after</li>
-          <li>Structured answers validated with Zod, plus 20 graded eval questions</li>
+          <li>Angular front end on .NET Framework services</li>
+          <li>Authentication and role-based access</li>
+          <li>SQL tuning that cut load time by 20%</li>
         </ul>
-        <ul class="tags" aria-label="Technologies"><li>TypeScript</li><li>Node.js</li><li>Express</li><li>Zod</li></ul>
-        <p class="proj-links">
-          <a class="link" href="https://github.com/sufyan-97/menu-assistant" target="_blank" rel="noopener">Source</a>
-        </p>
+        <ul class="tags" aria-label="Technologies"><li>.NET Framework</li><li>Angular</li><li>SQL</li></ul>
       </div>
-      <figure class="proj-fig"><div class="diagram" data-diagram="menu" role="img" aria-label="Flow: a question passes through need detection and retrieval to the LLM, then through a safety check before the reply."></div></figure>
+      <figure class="proj-fig"><div class="diagram" data-diagram="jewel" role="img" aria-label="Architecture: an Angular app goes through role-based access to .NET Framework services for orders, purchases, stock and sales, stored in SQL."></div></figure>
     </article>
 
   </div>
 </section>
 
 <!--
-  Client quotes. Uncomment and fill in with real quotes only: a LinkedIn
-  recommendation or a line from a client email, used with their permission.
+  Reviews. Real ones only: a LinkedIn recommendation, a platform review or a
+  line from a client email, used with that person's permission. Add entries to
+  the JSON below and the section, its nav link and the average rating appear
+  on their own. With an empty list, nothing is shown.
 
-<section class="section" id="quotes" aria-labelledby="quotes-h">
-  <header class="sec-head"><div>
-    <p class="label">In their words</p>
-    <h2 class="h2" id="quotes-h">What clients say.</h2>
-  </div></header>
-  <div class="quotes">
-    <figure class="quote">
-      <blockquote><p>Quote text.</p></blockquote>
-      <figcaption><b>Full name</b><span>Role, Company</span></figcaption>
-    </figure>
-  </div>
-</section>
+  { "quote": "What they wrote.", "name": "Full name", "role": "Role, Company",
+    "rating": 5, "source": "LinkedIn", "url": "https://..." }
+
+  "rating" (1 to 5), "source" and "url" are optional.
 -->
+<script type="application/json" id="reviews-data">[]</script>
+<section class="section" id="reviews" aria-labelledby="reviews-h" hidden>
+  <header class="sec-head">
+    <div>
+      <p class="label">In their words</p>
+      <h2 class="h2" id="reviews-h">What clients say.</h2>
+    </div>
+    <p class="rating" id="rating" hidden></p>
+  </header>
+  <div class="quotes" id="quotes"></div>
+</section>
 
 <section class="section" id="experience" aria-labelledby="exp-h">
   <header class="sec-head">
     <div>
-      <p class="label" data-scramble>03 / Experience</p>
+      <p class="label" data-scramble>04 / Experience</p>
       <h2 class="h2" id="exp-h" data-reveal="lines"><span class="l"><span>Where I&rsquo;ve</span></span><span class="l"><span>shipped.</span></span></h2>
     </div>
-    <div class="slot" data-field="num" data-text="03" aria-hidden="true"></div>
+    <div class="slot" data-field="num" data-text="04" aria-hidden="true"></div>
   </header>
   <ol class="timeline" id="timeline">
     <li class="job" data-reveal>
@@ -335,10 +444,10 @@
 <section class="section" id="stack" aria-labelledby="stack-h">
   <header class="sec-head">
     <div>
-      <p class="label" data-scramble>04 / Stack</p>
+      <p class="label" data-scramble>05 / Stack</p>
       <h2 class="h2" id="stack-h" data-reveal="lines"><span class="l"><span>Tools I</span></span><span class="l"><span>reach for.</span></span></h2>
     </div>
-    <div class="slot" data-field="num" data-text="04" aria-hidden="true"></div>
+    <div class="slot" data-field="num" data-text="05" aria-hidden="true"></div>
   </header>
   <dl class="stack">
     <div class="stack-row" data-reveal><dt>Languages</dt><dd><span>C#</span><span>TypeScript</span><span>JavaScript</span><span>Python</span><span>SQL</span></dd></div>
@@ -347,12 +456,13 @@
     <div class="stack-row" data-reveal><dt>Data</dt><dd><span>SQL Server</span><span>PostgreSQL</span><span>MySQL</span><span>MongoDB</span></dd></div>
     <div class="stack-row" data-reveal><dt>Messaging and APIs</dt><dd><span>REST</span><span>Microservices</span><span>RabbitMQ</span><span>Payment and notification APIs</span></dd></div>
     <div class="stack-row" data-reveal><dt>Cloud and delivery</dt><dd><span>AWS</span><span>Docker</span><span>Azure DevOps</span><span>CI/CD</span></dd></div>
+    <div class="stack-row" data-reveal><dt>AI</dt><dd><span>LLM integration</span><span>Structured outputs</span><span>Evals</span><span>AI coding assistants</span></dd></div>
     <div class="stack-row" data-reveal><dt>Ways of working</dt><dd><span>Agile / Scrum</span><span>Sprint planning</span><span>Code reviews</span><span>Unit testing</span><span>Mentoring</span></dd></div>
   </dl>
 </section>
 
 <section class="section contact" id="contact" aria-labelledby="contact-h">
-  <p class="label" data-scramble>05 / Contact</p>
+  <p class="label" data-scramble>06 / Contact</p>
   <h2 class="display display-sm" id="contact-h" data-field="text"><span class="line">Say hello.</span></h2>
   <div class="contact-grid">
     <p class="lede" data-reveal>Have a role or a product that needs someone who can own a feature from the database to the browser? Write to me.</p>

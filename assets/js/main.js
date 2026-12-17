@@ -1,4 +1,4 @@
-/* Page behaviour: reveals, scrambled labels, counters, diagrams, cursor frame. */
+/* Page behaviour: reviews, ticker, reveals, scrambled labels, counters, diagrams, cursor frame. */
 (function () {
   'use strict';
 
@@ -18,6 +18,120 @@
     a.href = 'mailto:' + addr;
     a.textContent = addr;
   });
+
+  /* ---------- reviews ---------- */
+
+  // The section is built only from the entries in #reviews-data. With an empty
+  // list it stays hidden, so nothing is shown until there are real reviews.
+  var NS = 'http://www.w3.org/2000/svg';
+  var STAR = 'M8 1.3l2.06 4.2 4.64.67-3.36 3.26.8 4.6L8 11.86l-4.14 2.17.8-4.6L1.3 6.17l4.64-.67z';
+  function make(tag, cls, text) {
+    var el = document.createElement(tag);
+    if (cls) el.className = cls;
+    if (text != null) el.textContent = text;
+    return el;
+  }
+  function starRow(cls) {
+    var row = make('span', cls);
+    for (var i = 0; i < 5; i++) {
+      var s = document.createElementNS(NS, 'svg');
+      s.setAttribute('viewBox', '0 0 16 16');
+      s.setAttribute('aria-hidden', 'true');
+      var p = document.createElementNS(NS, 'path');
+      p.setAttribute('d', STAR);
+      s.appendChild(p);
+      row.appendChild(s);
+    }
+    return row;
+  }
+  // Five outlined stars with a filled row on top, cut to the score, so 4.5
+  // shows as four and a half and is never rounded up.
+  function stars(n) {
+    var box = make('span', 'stars');
+    box.setAttribute('role', 'img');
+    box.setAttribute('aria-label', 'Rated ' + (Math.round(n * 10) / 10) + ' out of 5');
+    box.appendChild(starRow('stars-base'));
+    var fill = starRow('stars-fill');
+    fill.style.width = (Math.max(0, Math.min(5, n)) * 20).toFixed(1) + '%';
+    box.appendChild(fill);
+    return box;
+  }
+  (function () {
+    var section = document.getElementById('reviews');
+    var box = document.getElementById('quotes');
+    var data = document.getElementById('reviews-data');
+    if (!section || !box || !data) return;
+    var list = [];
+    try { list = JSON.parse(data.textContent || '[]'); } catch (e) { list = []; }
+    if (!(list instanceof Array)) return;
+    list = list.filter(function (r) { return r && typeof r.quote === 'string' && r.quote && typeof r.name === 'string' && r.name; });
+    if (!list.length) return;
+
+    var sum = 0, rated = 0;
+    list.forEach(function (r, i) {
+      var fig = make('figure', 'quote');
+      fig.setAttribute('data-reveal', '');
+      fig.style.setProperty('--d', (Math.min(i, 3) * 0.08).toFixed(2) + 's');
+      var bq = make('blockquote');
+      var score = Number(r.rating);
+      if (score >= 1 && score <= 5) { bq.appendChild(stars(score)); sum += score; rated++; }
+      bq.appendChild(make('p', '', r.quote));
+      fig.appendChild(bq);
+      var cap = make('figcaption');
+      cap.appendChild(make('b', '', r.name));
+      if (r.role) cap.appendChild(make('span', '', String(r.role)));
+      if (r.source || r.url) {
+        var label = 'via ' + (r.source || 'source');
+        if (typeof r.url === 'string' && /^https:\/\//.test(r.url)) {
+          var a = make('a', 'link', label);
+          a.href = r.url; a.target = '_blank'; a.rel = 'noopener';
+          cap.appendChild(a);
+        } else cap.appendChild(make('span', '', label));
+      }
+      fig.appendChild(cap);
+      box.appendChild(fig);
+    });
+
+    var rating = document.getElementById('rating');
+    if (rating && rated) {
+      var avg = sum / rated;
+      var big = make('b', '', avg.toFixed(1));
+      big.appendChild(make('em', '', '/ 5'));
+      rating.appendChild(big);
+      rating.appendChild(stars(avg));
+      rating.appendChild(make('span', '', 'from ' + rated + (rated === 1 ? ' review' : ' reviews')));
+      rating.hidden = false;
+    }
+    section.hidden = false;
+    var link = document.getElementById('nav-reviews');
+    if (link) link.hidden = false;
+  })();
+
+  /* ---------- ticker ---------- */
+
+  // One list in the markup; three copies are added here so the band can loop.
+  all('.ticker').forEach(function (t) {
+    var track = t.querySelector('.ticker-track'), list = track && track.querySelector('ul');
+    if (!list || still) return;
+    for (var i = 0; i < 3; i++) {
+      var copy = list.cloneNode(true);
+      copy.setAttribute('aria-hidden', 'true');
+      track.appendChild(copy);
+    }
+    t.classList.add('run');
+  });
+
+  /* ---------- cards light up under the pointer ---------- */
+
+  if (!still && window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    all('.card').forEach(function (c) {
+      c.addEventListener('pointermove', function (e) {
+        var r = c.getBoundingClientRect();
+        c.style.setProperty('--mx', (e.clientX - r.left).toFixed(0) + 'px');
+        c.style.setProperty('--my', (e.clientY - r.top).toFixed(0) + 'px');
+      }, { passive: true });
+    });
+  }
 
   /* ---------- reveal on scroll ---------- */
 
@@ -172,7 +286,6 @@
     }
   };
 
-  var NS = 'http://www.w3.org/2000/svg';
   var VW = 520, VH = 250, NODE_H = 30;
   function svg(tag, attrs, parent) {
     var el = document.createElementNS(NS, tag);

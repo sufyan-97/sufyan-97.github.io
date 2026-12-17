@@ -27,9 +27,26 @@ npx serve .
 | `index.html` | All content |
 | `assets/css/style.css` | Styles. Three colours: background, ink and one signal colour |
 | `assets/js/field.js` | The dot field |
-| `assets/js/main.js` | Reveals, counters, architecture diagrams, cursor frame |
+| `assets/js/main.js` | Reviews, ticker, reveals, counters, architecture diagrams, cursor frame |
 | `assets/fonts/` | Bricolage Grotesque and JetBrains Mono (SIL Open Font License) |
 
-## Client quotes
+## Reviews
 
-`index.html` contains a commented-out "What clients say" section, already styled. Add real quotes there, with the person's permission, and uncomment it.
+The "What clients say" section is drawn from the JSON list in `index.html` (`<script id="reviews-data">`). While the list is empty, the section and its nav link stay hidden.
+
+Add real reviews only, with the person's permission: a LinkedIn recommendation, a platform review or a line from a client email.
+
+```json
+[
+  {
+    "quote": "What they wrote.",
+    "name": "Full name",
+    "role": "Role, Company",
+    "rating": 5,
+    "source": "LinkedIn",
+    "url": "https://..."
+  }
+]
+```
+
+`rating` (1 to 5), `source` and `url` are optional. The average shown beside the heading is worked out from the entries that carry a rating.
